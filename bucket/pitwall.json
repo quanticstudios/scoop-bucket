@@ -1,16 +1,16 @@
 {
-    "version": "0.5.8",
+    "version": "0.6.0",
     "description": "Terminal multiplexer for coding agents",
     "homepage": "https://github.com/quanticstudios/pitwall",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.5.8/pitwall_windows_amd64.zip",
-            "hash": "b73899aac5ec875d3991bb854487f242816d4446b0afeac9ed84265a461e2c5a"
+            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.0/pitwall_windows_amd64.zip",
+            "hash": "9f7e2048d6e99b882968f995e6bb47b7c35c25710a0b8922f003b5ea4f8f4a8c"
         },
         "arm64": {
-            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.5.8/pitwall_windows_arm64.zip",
-            "hash": "9a8f69b7a9402ec1110925ac8078c4bcd53c13fa23af6558995d542a4f327e99"
+            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.0/pitwall_windows_arm64.zip",
+            "hash": "c6c966a6e393a9aba918408b4bd17a27ae2ecf4adc51e59f497d62d605f09015"
         }
     },
     "bin": "pitwall.exe",
